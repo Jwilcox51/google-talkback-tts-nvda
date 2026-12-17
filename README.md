@@ -1,6 +1,6 @@
 # Google TalkBack TTS
 
-Version 0.1.0, by Johnathon Wilcox.
+Version 0.2.0, by Johnathon Wilcox.
 
 Prototype NVDA add-on inspired by Google TalkBack voices. TalkBack uses
 the Android text-to-speech engine chosen on the phone, usually Google
@@ -9,11 +9,11 @@ included, not reviewers.
 
 ## Commands
 
-- **NVDA+Alt+F** — Google TalkBack female voice (sample pending)
+- **NVDA+Alt+F** — Google TalkBack female voice
 - **NVDA+Alt+M** — Google TalkBack male voice (sample pending)
 - **NVDA+Alt+0** — stop
 
-Samples pending a TalkBack video. This is not a full synthesizer yet.
+Female sample added from TalkBack video; male pending. This is not a full synthesizer yet.
 Goal: NVDA synthesizer driver selectable with Ctrl+Insert+S, each voice
 separate, device voice only even if some words are missing.
 
@@ -21,4 +21,4 @@ separate, device voice only even if some words are missing.
 
 Built with Muse from Meta (Angie), working with Johnathon Wilcox.
 GitHub collaboration has been requested; GitHub Copilot had not been used
-to build this add-on as of version 0.1.0.
+to build this add-on as of version 0.2.0.
